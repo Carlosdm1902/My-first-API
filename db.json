@@ -1,0 +1,25 @@
+{
+    "mangas": [
+        {
+            "id": 1,
+            "title": "One Piece",
+            "author": "Eiichiro Oda",
+            "genre": "Adventure",
+            "published_year": 1997
+        },
+        {
+            "id": 2,
+            "title": "Naruto",
+            "author": "Masashi Kishimoto",
+            "genre": "Action",
+            "published_year": 1999
+        },
+        {
+            "id": 3,
+            "title": "Attack on Titan",
+            "author": "Hajime Isayama",
+            "genre": "Dark Fantasy",
+            "published_year": 2009
+        }
+    ]
+}
